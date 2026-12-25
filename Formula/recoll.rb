@@ -1,8 +1,8 @@
 class Recoll < Formula
   desc "Full-text search for your desktop"
   homepage "https://www.recoll.org/"
-  url "https://www.recoll.org/recoll-1.46.0.tar.gz"
-  sha256 "eaf0226d9eb695aef140a84e3259e8dfe435c043bb897573c954e9a3ade63d24"
+  url "https://www.recoll.org/recoll-1.46.3.tar.gz"
+  sha256 "a0d235c59769f40bc39d8efd482d00c9b042f7d641158884fb9daa349ae98654"
   license "GPL-2.0-or-later"
   head "https://framagit.org/medoc92/recoll.git", branch: "master"
 
